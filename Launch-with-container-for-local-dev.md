@@ -6,7 +6,7 @@ Download jekyll image : https://hub.docker.com/r/jekyll/jekyll/
 
 ## set container name and choose image
 
-<img width="857" height="216" alt="image" src="https://github.com/user-attachments/assets/9207e26b-1e22-4355-b464-befac1fdbaa7" />
+<img alt="image" src="https://github.com/user-attachments/assets/9207e26b-1e22-4355-b464-befac1fdbaa7" />
 
 ## port mapping
 
