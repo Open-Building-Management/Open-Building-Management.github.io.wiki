@@ -1,0 +1,1 @@
+https://sketchupconverter.com/tools/skp-to-dae
