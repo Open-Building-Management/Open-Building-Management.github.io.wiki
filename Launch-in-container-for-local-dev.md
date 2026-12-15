@@ -25,3 +25,6 @@ Download jekyll image : https://hub.docker.com/r/jekyll/jekyll/
 ## run the site
 
 <img alt="image" src="https://github.com/user-attachments/assets/3e17654c-3b12-4299-9b59-3d1a56bb5163" />
+
+
+Nota : on peut utiliser l'option `--baseurl /obm-test`
