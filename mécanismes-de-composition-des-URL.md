@@ -1,4 +1,4 @@
-Emplacement | Construction | Rôle | nombre d'occurences de window.location
+Emplacement | Mécanisme | Rôle | Ooccurences de window.location
 --|--|--|-- 
 obm-navigation.js | window.location.origin + /oauth/cli.html | Ouverture du popup | 4
 obm-oauth.js | window.location.origin + /oauth/callback.html | Callback GitHub | 4
