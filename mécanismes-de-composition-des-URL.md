@@ -1,7 +1,7 @@
 Emplacement | Mécanisme | Rôle | Ooccurences de window.location
 --|--|--|-- 
-obm-navigation.js | window.location.origin + /oauth/cli.html | Ouverture du popup | 4
-obm-oauth.js | window.location.origin + /oauth/callback.html | Callback GitHub | 4
+obm-navigation.js | import de obm-oauth.js | Ouverture du popup | 3
+obm-oauth.js | window.location.origin + /oauth/callback.html | Callback GitHub | 5
 oauth/callback.html | new URL(returnUrl, window.location.origin) | Retour à la page initiale | 6
 oauth/cli.html | new URL(returnUrl, window.location.origin) | Retour à la page initiale | 4
 _includes/menu.html | Filtres Jekyll relative_url | Liens de navigation | 0
