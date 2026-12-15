@@ -28,3 +28,5 @@ Download jekyll image : https://hub.docker.com/r/jekyll/jekyll/
 
 
 Nota : on peut utiliser l'option `--baseurl /obm-test`
+
+si on utilise _config.yml : `--config _config.yml,_config_dev.yml`
